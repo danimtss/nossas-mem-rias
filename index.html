@@ -39,7 +39,7 @@ fotos.forEach((src,i)=>addSlot(src,i,'foto'));videos.forEach((src,i)=>addSlot(sr
 const inicio='';if(inicio){const dias=Math.floor((Date.now()-new Date(inicio+'T00:00:00').getTime())/86400000);document.getElementById('counter').textContent=dias+' dias de história'}
 </script><script>
 // IDs do Spotify, na mesma ordem dos comentários. Para novos itens, acrescente um ID.
-const spotifyIds=['1K64W9CWpVvreQhbT4zbrn','','6jhHK5XnkEFsPXz9kEPijH','4JLBDUYSaOMPYND0iWeSWQ','', '65vdMBskhx3akkG9vQlSH1','0YWNXGOEmG69eLEuxAKKww','0QPdjsMOUhwouq1NS3HwfQ','2NcQic8JxdjAlAHuNbOIRE','45S5WTQEGOB1VHr1Q4FuPl','5LYMamLv12UPbemOaTPyeV','1DwscornXpj8fmOmYVlqZt','5Ma3BlNVDtn3JiwMEafSaq'];
+const spotifyIds=['1K64W9CWpVvreQhbT4zbrn','46PjSe5gjfld6kIR1ksQV7','6jhHK5XnkEFsPXz9kEPijH','4JLBDUYSaOMPYND0iWeSWQ','0YojqXjn4xb5hblpFAhqJr', '65vdMBskhx3akkG9vQlSH1','0YWNXGOEmG69eLEuxAKKww','0QPdjsMOUhwouq1NS3HwfQ','2NcQic8JxdjAlAHuNbOIRE','45S5WTQEGOB1VHr1Q4FuPl','5LYMamLv12UPbemOaTPyeV','1DwscornXpj8fmOmYVlqZt','5Ma3BlNVDtn3JiwMEafSaq'];
 document.querySelectorAll('.song').forEach((song,i)=>{
  const id=spotifyIds[i], title=song.querySelector('h3').textContent;
  const url=id?'https://open.spotify.com/track/'+id:'https://open.spotify.com/search/'+encodeURIComponent(title);
